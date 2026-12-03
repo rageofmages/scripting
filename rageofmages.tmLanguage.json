@@ -1,0 +1,13 @@
+{
+  "name": "rageofmages",
+  "scopeName": "source.rageofmages",
+  "patterns": [
+    {
+      "match": "^[ \\t]*(once)(?=:[ \\t]*$)",
+      "captures": {
+        "1": { "name": "keyword.control.rageofmages" }
+      }
+    },
+    { "include": "source.python" }
+  ]
+}
